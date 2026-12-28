@@ -1,16 +1,16 @@
 {
-    "version": "0.5.6",
+    "version": "0.5.7",
     "description": "Fast multi-connection download manager for Windows with a browser extension.",
     "homepage": "https://smirsyad.github.io/downtrail/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/smirsyad/downtrail/releases/download/v0.5.6/Downtrail-0.5.6-windows-x64.zip",
-            "hash": "146bd49619998bfff98b330864e2e2f016005637b43b18aea255246ccb4f4c30"
+            "url": "https://github.com/smirsyad/downtrail/releases/download/v0.5.7/Downtrail-0.5.7-windows-x64.zip",
+            "hash": "b1adb11d23ecdd969efd7b346cfc2f9179cc43d914944de4d581cf18a6e6e7fd"
         },
         "arm64": {
-            "url": "https://github.com/smirsyad/downtrail/releases/download/v0.5.6/Downtrail-0.5.6-windows-arm64.zip",
-            "hash": "b2fbc3d934dc82ee82d0f6aac6c59bb67a61250fd832d5a3e0235ef5e887a4f0"
+            "url": "https://github.com/smirsyad/downtrail/releases/download/v0.5.7/Downtrail-0.5.7-windows-arm64.zip",
+            "hash": "3ef95d6ccc6a1c338d865a7a7ca8ad0f98b816b54836842b0eba7155e6409558"
         }
     },
     "extract_dir": "Downtrail",
